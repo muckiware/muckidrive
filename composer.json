@@ -5,8 +5,8 @@
     "type": "project",
     "require": {
         "composer-runtime-api": "^2.0",
-        "muckiware/core": ">=0.1 <0.2",
-        "muckiware/master": ">=0.0.1 <0.1",
+        "muckiware/core": ">=0.1 <1.0",
+        "muckiware/master": ">=0.1 <1.0",
         "shopware/conflicts": "*",
         "symfony/flex": "~2"
     },
@@ -80,6 +80,6 @@
     },
     "require-dev": {
         "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^9.5"
+        "phpunit/phpunit": "^11.5.58"
     }
 }
